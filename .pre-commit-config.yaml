@@ -13,6 +13,11 @@ repos:
       - id: end-of-file-fixer
       - id: trailing-whitespace
 
+  - repo: https://github.com/betterleaks/betterleaks
+    rev: bc75d2b1c15aa90276023ec7fd4c61ef5853af76  # frozen: v2.0.3
+    hooks:
+      - id: betterleaks-system
+
   # local tools assumed to be installed with mise, see mise.toml
   - repo: local
     hooks:

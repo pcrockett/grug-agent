@@ -26,7 +26,8 @@ first place. Secrets never get committed to the repo.
 ## Repo structure
 
 - `context/*.md`: contains important information for every session. Read all files here
-  at the start of every session.
+  at the start of every session. If `context/` starts to use more than 5% of your
+  context window, suggest moving things into `memory/`.
 - `memory/index.md`: contains a top-level index of memories. Read this every session.
   Only read the contents of other `memory/` files as-needed. The `memory/` folder is
   where you save information that doesn't necessarily need to be in every session, but
