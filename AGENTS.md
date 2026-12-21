@@ -70,7 +70,7 @@ consider using the `tagref list-tags` and `tagref list-refs` commands.
 
 ## Committing
 
-Don't auto-commit unless your human asks you to.
+**Don't make any git commits unless your human asks you to.**
 
 `dprint` is very opinionated about Markdown format. Pre-commit hooks will fail very
 frequently because of this. Don't bother your human about it, just re-stage the

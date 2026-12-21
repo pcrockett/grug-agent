@@ -65,5 +65,10 @@ bootstrapped.
 Run `mise exec -- just lint`. Fix errors if you see any.
 
 Then delete this command, `mise exec -- git commit` with an appropriate message, and
-tell the user to restart OpenCode. Ideally a restart will make it so you don't need
-`mise exec` anymore.
+tell the user to restart OpenCode.
+
+Ideally an OpenCode restart will make it so you don't need `mise exec` anymore. I say
+that for your benefit; you don't need to mention it to the human.
+
+Don't offer to continue the conversation when bootstrapping is complete. Just tell the
+user to exit and restart.
