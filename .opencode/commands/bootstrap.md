@@ -64,6 +64,6 @@ bootstrapped.
 
 Run `mise exec -- just lint`. Fix errors if you see any.
 
-Then delete this skill, `mise exec -- git commit` with an appropriate message, and tell
-the user to restart OpenCode. Ideally a restart will make it so you don't need `mise
-exec` anymore.
+Then delete this command, `mise exec -- git commit` with an appropriate message, and
+tell the user to restart OpenCode. Ideally a restart will make it so you don't need
+`mise exec` anymore.
