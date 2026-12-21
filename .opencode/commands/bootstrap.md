@@ -50,7 +50,7 @@ integration. See [install docs](https://mise.jdx.dev/installing-mise.html) and
 [shell setup](https://mise.jdx.dev/shell-setup.html). Only install and configure mise if
 your human explicitly asks you to do it for them.
 
-Use `mise install` to test whether mise is correctly configured.
+Use `mise trust` and `mise install` to test whether mise is correctly configured.
 
 Then if necessary, run:
 
