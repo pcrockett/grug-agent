@@ -72,6 +72,7 @@ main() {
   pre_commit_check
 
   static_context="$(
+    cat_path README.md              # [file:README.md]
     cat_sorted_files context "*.md" # [dir:context]
     cat_path "memory/index.md"      # [file:memory/index.md]
   )"
