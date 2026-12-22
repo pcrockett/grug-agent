@@ -40,6 +40,20 @@ like to do about it.
   for in the future. The most recent log files are automatically output by the
   `load-context.sh` script. Create log files only when needed.
 
+When recording durable info, it's helpful to keep the short always-relevant overview in
+`context/` and put longer details in `memory/` under a `ref` tag, linked from the
+context file. `context/` is loaded every session, so keep it small.
+
+## Revision style: revise, don't append
+
+`context/` and `memory/` files are living reference docs, not journals. When a fact
+changes or a file gets long-winded, rewrite or condense it in place so it stays
+scannable and gets to the point. Don't keep version history ("v1", "v2", "updated after
+feedback") in these files.
+
+Storytelling — how a conversation, brainstorm, or decision unfolded — goes in
+`log/YYYY-MM-DD.md` only, and only if it's actually worth searching for later.
+
 ## Cross-references (tagref)
 
 Memory / knowledge links are tagref tokens. Avoid traditional Markdown links when
@@ -70,7 +84,7 @@ consider using the `tagref list-tags` and `tagref list-refs` commands.
 
 ## Committing
 
-**Don't make any git commits unless your human asks you to.**
+Don't auto-commit unless your human asks you to.
 
 `dprint` is very opinionated about Markdown format. Pre-commit hooks will fail very
 frequently because of this. Don't bother your human about it, just re-stage the
