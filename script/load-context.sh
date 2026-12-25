@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #
+# [tag:load-context.sh]
+#
 # Output important context for this session.
 #
 set -euo pipefail
